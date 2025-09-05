@@ -1,0 +1,20 @@
+(RULES
+B a -> BA ,
+B b -> B B ,
+BA a -> BAA ,
+BA b -> BA B ,
+BAA a -> BAA A ,
+BAA b -> BAAB ,
+BAAB a -> BAAB A ,
+BAAB b -> BAABB ,
+BAABB a -> BAABB A ,
+BAABB b -> BAABBB ,
+BAABBB a -> BAABBBA ,
+BAABBB b -> BAABBB B ,
+BAABBBA a -> BAABBBA A ,
+BAABBBA b -> BAABBBAB ,
+BAABBBAB a -> BAABBBABA ,
+BAABBBAB b -> BAABBBAB B ,
+BAABBBABA -> a ,
+A -> b a a b b b a b a
+)

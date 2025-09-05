@@ -1,0 +1,22 @@
+(RULES
+B a -> BA ,
+B b -> B B ,
+BA a -> BAA ,
+BA b -> BA B ,
+BAA a -> BAAA ,
+BAA b -> BAA B ,
+BAAA a -> BAAA A ,
+BAAA b -> BAAAB ,
+BAAAB a -> BAAABA ,
+BAAAB b -> BAAAB B ,
+BAAABA a -> BAAABAA ,
+BAAABA b -> BAAABA B ,
+BAAABAA a -> BAAABAAA ,
+BAAABAA b -> BAAABAA B ,
+BAAABAAA -> a b a ,
+A a -> A A ,
+A b -> AB ,
+AB a -> ABA ,
+AB b -> AB B ,
+ABA -> b a a a b a a a
+)
